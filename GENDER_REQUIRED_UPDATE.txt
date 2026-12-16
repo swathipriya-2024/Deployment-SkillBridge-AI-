@@ -1,0 +1,4 @@
+Gender is now mandatory in Job Seeker Personal Information.
+Allowed values: Male, Female, Others.
+Frontend validation and backend validation are both enabled.
+Resume, LinkedIn and GitHub remain optional.

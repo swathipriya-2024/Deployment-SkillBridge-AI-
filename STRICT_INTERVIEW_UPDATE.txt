@@ -1,0 +1,16 @@
+SkillBridge Strict Interview Update
+
+- Each of the 5 AI-generated interview questions has a maximum of 45 seconds.
+- Candidate can submit early; the next question starts immediately.
+- At 45 seconds, the current answer is auto-submitted (empty answers are scored as 0).
+- Old client-side formula that forced scores to 45+ has been removed.
+- Final evaluation is performed by Gemini through POST /interview/evaluate.
+- Greetings such as hi/hello, empty answers, and non-answers are hard-capped at very low scores.
+- Content quality is the primary scoring factor.
+- Prompt responses can receive a small speed bonus (maximum 5 points total), only when
+  the content is already substantive.
+- Gemini is asked to identify possible external/AI-assisted patterns and apply only a
+  modest penalty. This is a likelihood signal, not proof of AI use.
+- A conservative fallback is used if Gemini evaluation is temporarily unavailable;
+  it cannot produce a score above 45.
+- Added optional Gender field: Male, Female, Others.

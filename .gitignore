@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+Backend/.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log.env
+**/.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+isrgrootx1.pem
